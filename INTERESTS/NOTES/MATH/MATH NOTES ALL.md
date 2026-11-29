@@ -220,6 +220,26 @@ $\huge \frac{d}{dx} sec^{-1}(x) = \frac{1}{x\sqrt{x^2-1}}$
 
 
 
+17 - PRODUCT RULE PROOF
+
+<img width="1782" height="894" alt="image" src="https://github.com/user-attachments/assets/8425b6ef-710c-4bbe-bdb6-ec42421fd5aa" />
+
+
+
+
+
+18 - QUOTIENT RULE PROOF
+
+
+
+
+
+19 - CHAIN RULE PROOF
+
+
+
+
+
 
 
 
