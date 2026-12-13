@@ -1,4 +1,5 @@
-# mechanics 
+# mechanics (from Taylor's Classical Mechanics)
+## MY take on it
 
                                                                                                    
                                                                                                    
@@ -67,6 +68,36 @@
 
 
 --------------
+
+
+# CHAPTER 1: NEWTONS LAWS OF MOTION
+
+## 1.1: Classical mech. introduction/Space and time
+
+Time is a one dimensional parameter where  $t \in \mathbb{R}$. As R is a continuous, linear field, $\Delta t$ is defined as a simple subtraction, $t_2 - t_1$. this assumes a non-relativistic, absolute time for all observers, no matter how fast they are going (Einstein would NOT be happy). 
+
+In classical mechanics, the space is modeled by a 3D Euclidean space, $\mathbb{E}^3$, and to compute stuff algebraically, we assume an origin O within a relative coordinate system, where each axis is denoted by a unit-vector/basis arrow or whatever you want to call it. Commonly, they are written as $\hat{i}, \hat{j}, \hat{k}$, (or $\hat{\mathbf{e}}_1, \hat{\mathbf{e}}_2, \hat{\mathbf{e}}_3$ if you really want to test your luck in not making penslip mistakes)
+
+vectors are defined as a mathematical object who has a defined position in a given coordinate system. Taking cartesian coordinate system, for example, with perpendicular unit vectors $\hat{e}_1, \hat{e}_2, \hat{e}_3$, a vector can be written as following:
+
+$\mathbf{r}(t) = \sum_{i=1}^{3} x_i(t) \hat{\mathbf{e}}_i = x_1(t)\hat{\mathbf{e}}_1 + x_2(t)\hat{\mathbf{e}}_2 + x_3(t)\hat{\mathbf{e}}_3$
+
+PROOF OF ORIGIN INDEPENDENSE IN DISPLACEMENT
+
+<img width="1330" height="797" alt="image" src="https://github.com/user-attachments/assets/ba9ae4f8-0154-43b5-9185-c0af85f273d1" />
+
+
+proof that v(t) = x'(t)
+<img width="1339" height="647" alt="image" src="https://github.com/user-attachments/assets/6303107f-06f0-47f6-b021-38aa899de54b" />
+same logic can be applied to find acceleration: a(t) = v'(t)
+
+LIKEWISE, integrating the a(t) will result in v(t), and integrating v(t) will result in x(t)
+
+
+
+
+
+
 
 
 
