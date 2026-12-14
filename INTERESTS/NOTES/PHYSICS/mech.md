@@ -1,5 +1,6 @@
 # mechanics (from Taylor's Classical Mechanics)
 ## MY take on it
+(starts after the ascii landau)
 
                                                                                                    
                                                                                                    
@@ -92,6 +93,14 @@ proof that v(t) = x'(t)
 same logic can be applied to find acceleration: a(t) = v'(t)
 
 LIKEWISE, integrating the a(t) will result in v(t), and integrating v(t) will result in x(t)
+
+### (a) SOLVED PROBLEM (there was more but im not gonna write out 6 pages worth of integrals so just one this section)
+<img width="1311" height="927" alt="image" src="https://github.com/user-attachments/assets/b5bfbd8d-f610-4b70-8891-dc440b3ece11" />
+
+## 1.2: NEWTON'S LAWS (first and second law)
+
+
+
 
 
 
