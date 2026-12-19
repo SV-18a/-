@@ -83,7 +83,11 @@ vectors are defined as a mathematical object who has a defined position in a giv
 
 $\mathbf{r}(t) = \sum_{i=1}^{3} x_i(t) \hat{\mathbf{e}}_i = x_1(t)\hat{\mathbf{e}}_1 + x_2(t)\hat{\mathbf{e}}_2 + x_3(t)\hat{\mathbf{e}}_3$
 
-PROOF OF ORIGIN INDEPENDENSE IN DISPLACEMENT
+*quick note on cross/dot products:
+<img width="1730" height="1008" alt="image" src="https://github.com/user-attachments/assets/2fefb651-3ddd-47b9-92ed-765f37cd0bcf" />
+
+
+PROOF OF ORIGIN INDEPENDENCE IN DISPLACEMENT
 
 <img width="1330" height="797" alt="image" src="https://github.com/user-attachments/assets/ba9ae4f8-0154-43b5-9185-c0af85f273d1" />
 
@@ -98,6 +102,22 @@ LIKEWISE, integrating the a(t) will result in v(t), and integrating v(t) will re
 <img width="1311" height="927" alt="image" src="https://github.com/user-attachments/assets/b5bfbd8d-f610-4b70-8891-dc440b3ece11" />
 
 ## 1.2: NEWTON'S LAWS (first and second law)
+
+first law is the law of inertia (obj. at rest stays at rest unless acted upon by an unbalances external force (WORKS ONLY IN INERTIAL FRAMES OF REF.))
+
+
+second law is this
+<img width="1524" height="913" alt="image" src="https://github.com/user-attachments/assets/afa25193-63ba-4848-acdb-2dd9b00e9346" />
+
+
+third law
+<img width="1464" height="559" alt="image" src="https://github.com/user-attachments/assets/1e134702-8a87-459c-be0d-eb27207d1adb" />
+
+
+
+stuff
+<img width="1565" height="878" alt="image" src="https://github.com/user-attachments/assets/66737437-245f-4077-a6bc-24dd74058993" />
+
 
 
 
